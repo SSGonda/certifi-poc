@@ -29,9 +29,7 @@
 		<h1 class="mb-3 text-4xl font-black tracking-tight text-green-900">
 			Qualitative Verification.
 		</h1>
-		<h2 class="text-lg font-medium tracking-tight">
-			Scope of Verification
-		</h2>
+		<h2 class="text-lg font-medium tracking-tight">Scope of Verification</h2>
 	</div>
 
 	<div class="mb-10 flex flex-col gap-4">

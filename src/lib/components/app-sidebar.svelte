@@ -28,7 +28,7 @@
 						title: 'Scope of Verification',
 						url: '/form/qualitative'
 					},
-                    {
+					{
 						title: 'Method Validation Study',
 						url: '/form/qualitative/mvstudy'
 					},

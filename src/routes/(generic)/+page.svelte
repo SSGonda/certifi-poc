@@ -7,7 +7,7 @@
 	import * as Card from '$lib/components/ui/card/index.js';
 	import * as Table from '$lib/components/ui/table/index.js';
 	import * as Dialog from '$lib/components/ui/dialog/index.js';
-    import * as RadioGroup from "$lib/components/ui/radio-group/index.js";
+	import * as RadioGroup from '$lib/components/ui/radio-group/index.js';
 	import FileDropZone from '$lib/components/ui/file-drop-zone/file-drop-zone.svelte';
 
 	const scopes = [
@@ -72,54 +72,52 @@
 	<div>
 		<Dialog.Root>
 			<Dialog.Trigger>
-                <Button class="bg-green-900">Answer new form</Button>
-            </Dialog.Trigger>
+				<Button class="bg-green-900">Answer new form</Button>
+			</Dialog.Trigger>
 			<Dialog.Content>
 				<Dialog.Header>
 					<Dialog.Title>Answer new form for ISO 16140-3</Dialog.Title>
 					<Dialog.Description>
-                        <div class="flex flex-col gap-4">
-                            <h3 class="mb-3">Select the type of form you would like to answer</h3>
-                            <RadioGroup.Root value="option-one">
-                            <div class="flex items-center space-x-2">
-                                <RadioGroup.Item value="option-one" id="option-one" />
-                                <Label for="option-one">Qualitative</Label>
-                            </div>
-                            <div class="flex items-center space-x-2">
-                                <RadioGroup.Item value="option-two" id="option-two" />
-                                <Label for="option-two">Quantitative</Label>
-                            </div>
-                            </RadioGroup.Root>
-                        </div>
+						<div class="flex flex-col gap-4">
+							<h3 class="mb-3">Select the type of form you would like to answer</h3>
+							<RadioGroup.Root value="option-one">
+								<div class="flex items-center space-x-2">
+									<RadioGroup.Item value="option-one" id="option-one" />
+									<Label for="option-one">Qualitative</Label>
+								</div>
+								<div class="flex items-center space-x-2">
+									<RadioGroup.Item value="option-two" id="option-two" />
+									<Label for="option-two">Quantitative</Label>
+								</div>
+							</RadioGroup.Root>
+						</div>
 					</Dialog.Description>
 				</Dialog.Header>
-                <Dialog.Footer>
-                    <Button class="bg-green-900" href="/form/qualitative/">Start form</Button>
-                </Dialog.Footer>
+				<Dialog.Footer>
+					<Button class="bg-green-900" href="/form/qualitative/">Start form</Button>
+				</Dialog.Footer>
 			</Dialog.Content>
 		</Dialog.Root>
 
-        <Dialog.Root>
+		<Dialog.Root>
 			<Dialog.Trigger>
-                <Button variant="secondary">Import form</Button>
-            </Dialog.Trigger>
+				<Button variant="secondary">Import form</Button>
+			</Dialog.Trigger>
 			<Dialog.Content>
 				<Dialog.Header>
 					<Dialog.Title>Import form for ISO 16140-3</Dialog.Title>
 					<Dialog.Description>
-                        <div class="flex flex-col gap-4">
-                            <h3 class="mb-3">Import an exported Certifi form</h3>
-                            <FileDropZone />
-                        </div>
+						<div class="flex flex-col gap-4">
+							<h3 class="mb-3">Import an exported Certifi form</h3>
+							<FileDropZone />
+						</div>
 					</Dialog.Description>
 				</Dialog.Header>
-                <Dialog.Footer>
-                    <Button class="bg-green-900">Import</Button>
-                </Dialog.Footer>
+				<Dialog.Footer>
+					<Button class="bg-green-900">Import</Button>
+				</Dialog.Footer>
 			</Dialog.Content>
 		</Dialog.Root>
-
-
 	</div>
 
 	<div class="flex gap-3">
@@ -140,7 +138,10 @@
 						<Table.Cell>{form.type}</Table.Cell>
 						<Table.Cell>{form.method}</Table.Cell>
 						<Table.Cell><Progress value={form.progress} /></Table.Cell>
-						<Table.Cell><Button variant="outline">Options</Button> <Button href="/form/qualitative/" class="bg-green-800">Continue</Button></Table.Cell>
+						<Table.Cell
+							><Button variant="outline">Options</Button>
+							<Button href="/form/qualitative/" class="bg-green-800">Continue</Button></Table.Cell
+						>
 					</Table.Row>
 				{/each}
 			</Table.Body>

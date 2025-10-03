@@ -8,7 +8,7 @@
 	import Trash2Icon from '@lucide/svelte/icons/trash-2';
 	let {
 		projects,
-        title = 'Submissions'
+		title = 'Submissions'
 	}: {
 		projects: {
 			name: string;
@@ -17,7 +17,7 @@
 			// eslint-disable-next-line @typescript-eslint/no-explicit-any
 			icon: any;
 		}[];
-        title: string;
+		title: string;
 	} = $props();
 	const sidebar = useSidebar();
 </script>

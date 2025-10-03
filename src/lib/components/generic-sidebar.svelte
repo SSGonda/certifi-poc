@@ -3,8 +3,8 @@
 	import BotIcon from '@lucide/svelte/icons/bot';
 	import GalleryVerticalEndIcon from '@lucide/svelte/icons/gallery-vertical-end';
 	import BookA from '@lucide/svelte/icons/book-a';
-    import Home from '@lucide/svelte/icons/home';
-    import Settings from '@lucide/svelte/icons/settings';
+	import Home from '@lucide/svelte/icons/home';
+	import Settings from '@lucide/svelte/icons/settings';
 	// This is sample data.
 	const data = {
 		user: {

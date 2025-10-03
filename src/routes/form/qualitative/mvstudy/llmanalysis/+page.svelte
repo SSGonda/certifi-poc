@@ -8,152 +8,153 @@
 	import * as Table from '$lib/components/ui/table/index.js';
 
 	const enrichmentProtocols = [
-  // Raw meat/poultry
-  {
-    "sampleMatrix": "Raw ground beef",
-    "sampleSize": "25 g",
-    "enrichmentBrothVolume": "225 mL ISO BPW (prewarmed)",
-    "enrichmentTemperature": "41.5 °C",
-    "enrichmentTime": "10–24 h"
-  },
-  {
-    "sampleMatrix": "Raw ground beef",
-    "sampleSize": "325 g",
-    "enrichmentBrothVolume": "975 mL ISO BPW (prewarmed)",
-    "enrichmentTemperature": "41.5 °C",
-    "enrichmentTime": "10–24 h"
-  },
-  {
-    "sampleMatrix": "Raw ground chicken",
-    "sampleSize": "25 g",
-    "enrichmentBrothVolume": "225 mL ISO BPW (prewarmed)",
-    "enrichmentTemperature": "41.5 °C",
-    "enrichmentTime": "10–24 h"
-  },
-  {
-    "sampleMatrix": "Raw ground chicken",
-    "sampleSize": "325 g",
-    "enrichmentBrothVolume": "975 mL ISO BPW (prewarmed)",
-    "enrichmentTemperature": "41.5 °C",
-    "enrichmentTime": "10–24 h"
-  },
-  {
-    "sampleMatrix": "Cooked breaded chicken",
-    "sampleSize": "25 g",
-    "enrichmentBrothVolume": "225 mL ISO BPW",
-    "enrichmentTemperature": "37 °C",
-    "enrichmentTime": "14–24 h"
-  },
-  {
-    "sampleMatrix": "Cooked breaded chicken",
-    "sampleSize": "325 g",
-    "enrichmentBrothVolume": "2925 mL ISO BPW",
-    "enrichmentTemperature": "37 °C",
-    "enrichmentTime": "18–24 h"
-  },
-  // Dry and other foods
-  {
-    "sampleMatrix": "Dry dog food",
-    "sampleSize": "25 g",
-    "enrichmentBrothVolume": "225 mL ISO BPW",
-    "enrichmentTemperature": "37 °C",
-    "enrichmentTime": "18–24 h"
-  },
-  {
-    "sampleMatrix": "Dry dog food",
-    "sampleSize": "375 g",
-    "enrichmentBrothVolume": "1500 mL ISO BPW",
-    "enrichmentTemperature": "37 °C",
-    "enrichmentTime": "18–24 h"
-  },
-  {
-    "sampleMatrix": "Black pepper, raw whole shrimp, raw bagged spinach, pasteurized processed American cheese",
-    "sampleSize": "25 g",
-    "enrichmentBrothVolume": "225 mL ISO BPW",
-    "enrichmentTemperature": "37 °C",
-    "enrichmentTime": "18–24 h"
-  },
-  // Carcass/Rinse
-  {
-    "sampleMatrix": "Chicken carcass rinse",
-    "sampleSize": "30 mL",
-    "enrichmentBrothVolume": "30 mL ISO BPW (prewarmed)",
-    "enrichmentTemperature": "41.5 °C",
-    "enrichmentTime": "18–24 h"
-  },
-  {
-    "sampleMatrix": "Chicken carcass sponge",
-    "sampleSize": "1 sponge",
-    "enrichmentBrothVolume": "50 mL ISO BPW (prewarmed)",
-    "enrichmentTemperature": "41.5 °C",
-    "enrichmentTime": "18–24 h"
-  },
-  // Other foods/Ingredients
-  {
-    "sampleMatrix": "Instant nonfat dry milk",
-    "sampleSize": "25 g",
-    "enrichmentBrothVolume": "225 mL ISO BPW",
-    "enrichmentTemperature": "37 °C",
-    "enrichmentTime": "20–24 h"
-  },
-  {
-    "sampleMatrix": "Cocoa powder",
-    "sampleSize": "25 g",
-    "enrichmentBrothVolume": "225 mL ISO BPW",
-    "enrichmentTemperature": "37 °C",
-    "enrichmentTime": "24–28 h"
-  },
-  {
-    "sampleMatrix": "Pasteurized liquid whole egg",
-    "sampleSize": "100 mL",
-    "enrichmentBrothVolume": "900 mL ISO BPW",
-    "enrichmentTemperature": "37 °C",
-    "enrichmentTime": "18–24 h"
-  },
-  {
-    "sampleMatrix": "Spent sprout irrigation water",
-    "sampleSize": "375 mL",
-    "enrichmentBrothVolume": "3375 mL ISO BPW",
-    "enrichmentTemperature": "37 °C",
-    "enrichmentTime": "18–24 h"
-  },
-  {
-    "sampleMatrix": "Creamy peanut butter",
-    "sampleSize": "25 g",
-    "enrichmentBrothVolume": "225 mL ISO BPW",
-    "enrichmentTemperature": "37 °C",
-    "enrichmentTime": "18–24 h"
-  },
-  {
-    "sampleMatrix": "Creamy peanut butter",
-    "sampleSize": "375 g",
-    "enrichmentBrothVolume": "3375 mL ISO BPW",
-    "enrichmentTemperature": "37 °C",
-    "enrichmentTime": "18–24 h"
-  },
-  // Environmental
-  {
-    "sampleMatrix": "Sealed concrete",
-    "sampleSize": "1 sponge",
-    "enrichmentBrothVolume": "225 mL ISO BPW (prewarmed)",
-    "enrichmentTemperature": "41.5 °C",
-    "enrichmentTime": "18–24 h"
-  },
-  {
-    "sampleMatrix": "Stainless steel",
-    "sampleSize": "1 swab",
-    "enrichmentBrothVolume": "10 mL ISO BPW (prewarmed)",
-    "enrichmentTemperature": "41.5 °C",
-    "enrichmentTime": "18–24 h"
-  },
-  {
-    "sampleMatrix": "Sealed ceramic tile",
-    "sampleSize": "1 sponge",
-    "enrichmentBrothVolume": "50 mL ISO BPW (prewarmed)",
-    "enrichmentTemperature": "41.5 °C",
-    "enrichmentTime": "18–24 h"
-  }
-];
+		// Raw meat/poultry
+		{
+			sampleMatrix: 'Raw ground beef',
+			sampleSize: '25 g',
+			enrichmentBrothVolume: '225 mL ISO BPW (prewarmed)',
+			enrichmentTemperature: '41.5 °C',
+			enrichmentTime: '10–24 h'
+		},
+		{
+			sampleMatrix: 'Raw ground beef',
+			sampleSize: '325 g',
+			enrichmentBrothVolume: '975 mL ISO BPW (prewarmed)',
+			enrichmentTemperature: '41.5 °C',
+			enrichmentTime: '10–24 h'
+		},
+		{
+			sampleMatrix: 'Raw ground chicken',
+			sampleSize: '25 g',
+			enrichmentBrothVolume: '225 mL ISO BPW (prewarmed)',
+			enrichmentTemperature: '41.5 °C',
+			enrichmentTime: '10–24 h'
+		},
+		{
+			sampleMatrix: 'Raw ground chicken',
+			sampleSize: '325 g',
+			enrichmentBrothVolume: '975 mL ISO BPW (prewarmed)',
+			enrichmentTemperature: '41.5 °C',
+			enrichmentTime: '10–24 h'
+		},
+		{
+			sampleMatrix: 'Cooked breaded chicken',
+			sampleSize: '25 g',
+			enrichmentBrothVolume: '225 mL ISO BPW',
+			enrichmentTemperature: '37 °C',
+			enrichmentTime: '14–24 h'
+		},
+		{
+			sampleMatrix: 'Cooked breaded chicken',
+			sampleSize: '325 g',
+			enrichmentBrothVolume: '2925 mL ISO BPW',
+			enrichmentTemperature: '37 °C',
+			enrichmentTime: '18–24 h'
+		},
+		// Dry and other foods
+		{
+			sampleMatrix: 'Dry dog food',
+			sampleSize: '25 g',
+			enrichmentBrothVolume: '225 mL ISO BPW',
+			enrichmentTemperature: '37 °C',
+			enrichmentTime: '18–24 h'
+		},
+		{
+			sampleMatrix: 'Dry dog food',
+			sampleSize: '375 g',
+			enrichmentBrothVolume: '1500 mL ISO BPW',
+			enrichmentTemperature: '37 °C',
+			enrichmentTime: '18–24 h'
+		},
+		{
+			sampleMatrix:
+				'Black pepper, raw whole shrimp, raw bagged spinach, pasteurized processed American cheese',
+			sampleSize: '25 g',
+			enrichmentBrothVolume: '225 mL ISO BPW',
+			enrichmentTemperature: '37 °C',
+			enrichmentTime: '18–24 h'
+		},
+		// Carcass/Rinse
+		{
+			sampleMatrix: 'Chicken carcass rinse',
+			sampleSize: '30 mL',
+			enrichmentBrothVolume: '30 mL ISO BPW (prewarmed)',
+			enrichmentTemperature: '41.5 °C',
+			enrichmentTime: '18–24 h'
+		},
+		{
+			sampleMatrix: 'Chicken carcass sponge',
+			sampleSize: '1 sponge',
+			enrichmentBrothVolume: '50 mL ISO BPW (prewarmed)',
+			enrichmentTemperature: '41.5 °C',
+			enrichmentTime: '18–24 h'
+		},
+		// Other foods/Ingredients
+		{
+			sampleMatrix: 'Instant nonfat dry milk',
+			sampleSize: '25 g',
+			enrichmentBrothVolume: '225 mL ISO BPW',
+			enrichmentTemperature: '37 °C',
+			enrichmentTime: '20–24 h'
+		},
+		{
+			sampleMatrix: 'Cocoa powder',
+			sampleSize: '25 g',
+			enrichmentBrothVolume: '225 mL ISO BPW',
+			enrichmentTemperature: '37 °C',
+			enrichmentTime: '24–28 h'
+		},
+		{
+			sampleMatrix: 'Pasteurized liquid whole egg',
+			sampleSize: '100 mL',
+			enrichmentBrothVolume: '900 mL ISO BPW',
+			enrichmentTemperature: '37 °C',
+			enrichmentTime: '18–24 h'
+		},
+		{
+			sampleMatrix: 'Spent sprout irrigation water',
+			sampleSize: '375 mL',
+			enrichmentBrothVolume: '3375 mL ISO BPW',
+			enrichmentTemperature: '37 °C',
+			enrichmentTime: '18–24 h'
+		},
+		{
+			sampleMatrix: 'Creamy peanut butter',
+			sampleSize: '25 g',
+			enrichmentBrothVolume: '225 mL ISO BPW',
+			enrichmentTemperature: '37 °C',
+			enrichmentTime: '18–24 h'
+		},
+		{
+			sampleMatrix: 'Creamy peanut butter',
+			sampleSize: '375 g',
+			enrichmentBrothVolume: '3375 mL ISO BPW',
+			enrichmentTemperature: '37 °C',
+			enrichmentTime: '18–24 h'
+		},
+		// Environmental
+		{
+			sampleMatrix: 'Sealed concrete',
+			sampleSize: '1 sponge',
+			enrichmentBrothVolume: '225 mL ISO BPW (prewarmed)',
+			enrichmentTemperature: '41.5 °C',
+			enrichmentTime: '18–24 h'
+		},
+		{
+			sampleMatrix: 'Stainless steel',
+			sampleSize: '1 swab',
+			enrichmentBrothVolume: '10 mL ISO BPW (prewarmed)',
+			enrichmentTemperature: '41.5 °C',
+			enrichmentTime: '18–24 h'
+		},
+		{
+			sampleMatrix: 'Sealed ceramic tile',
+			sampleSize: '1 sponge',
+			enrichmentBrothVolume: '50 mL ISO BPW (prewarmed)',
+			enrichmentTemperature: '41.5 °C',
+			enrichmentTime: '18–24 h'
+		}
+	];
 </script>
 
 <section class="mx-10 my-10 flex flex-col gap-3 px-4 py-3">
@@ -161,9 +162,7 @@
 		<h1 class="mb-3 text-4xl font-black tracking-tight text-green-900">
 			Qualitative Verification.
 		</h1>
-		<h2 class="text-lg font-medium tracking-tight">
-			Method Validation Study
-		</h2>
+		<h2 class="text-lg font-medium tracking-tight">Method Validation Study</h2>
 	</div>
 
 	<div class="mb-10 flex flex-col gap-4">
@@ -194,17 +193,9 @@
 		</Table.Root>
 
 		<div>
-			<Button
-				class="bg-green-800">
-				Confirm
-			</Button>
-			<Button
-				variant="secondary">
-				Discard
-			</Button>
+			<Button class="bg-green-800">Confirm</Button>
+			<Button variant="secondary">Discard</Button>
 		</div>
-
-
 	</div>
 
 	<div class="flex max-w-2xl items-center gap-4 justify-self-end">
